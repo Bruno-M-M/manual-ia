@@ -1,0 +1,50 @@
+services:
+  ollama:
+    image: ollama/ollama
+    ports: ["11434:11434"]
+    volumes: [ollama:/root/.ollama]
+    environment:
+      OLLAMA_CONTEXT_LENGTH: "8192"   # ver capítulo 1: contexto
+
+  neo4j:
+    image: neo4j:5
+    ports: ["7474:7474", "7687:7687"]
+    volumes: [neo4j:/data]
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD}
+      NEO4J_PLUGINS: '["apoc", "n10s"]'
+
+  postgres:
+    image: postgres:16
+    volumes: [postgres:/var/lib/postgresql/data]
+    environment:
+      POSTGRES_USER: n8n
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: n8n
+
+  n8n:
+    image: docker.n8n.io/n8nio/n8n
+    ports: ["5678:5678"]
+    depends_on: [postgres]
+    volumes: [n8n:/home/node/.n8n]
+    environment:
+      DB_TYPE: postgresdb
+      DB_POSTGRESDB_HOST: postgres
+      DB_POSTGRESDB_DATABASE: n8n
+      DB_POSTGRESDB_USER: n8n
+      DB_POSTGRESDB_PASSWORD: ${POSTGRES_PASSWORD}
+
+    open-webui:
+      image: ghcr.io/open-webui/open-webui:main
+      ports: ["3000:8080"]
+      depends_on: [ollama]
+      volumes: [open-webui:/app/backend/data]
+      environment:
+        OLLAMA_BASE_URL: http://ollama:11434
+
+volumes:
+  ollama:
+  neo4j:
+  postgres:
+  n8n:
+  open-webui:

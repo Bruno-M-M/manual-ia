@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+.venv-1/
+data/libro/original/
+data/uso.csv
