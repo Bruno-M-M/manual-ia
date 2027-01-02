@@ -47,14 +47,34 @@ def _recortar_json(texto: str) -> str:
         raise ValueError("La respuesta no contiene un objeto JSON")
     return texto[inicio : fin + 1]
 
+EJEMPLO_TEXTO = (
+    "Aquella tarde, la maestra Rosa Albornoz, a quien todos llamaban "
+    "la señorita Rosa, discutió con el boticario Julián Pinto en la plaza de San Roque."
+)
+EJEMPLO_JSON = ExtraccionCapitulo(
+    personajes=[
+        Personaje(nombre="Rosa Albornoz", alias=["la señorita Rosa"], descripcion="Es maestra."),
+        Personaje(nombre="Julián Pinto", descripcion="Es boticario."),
+    ],
+    lugares=[Lugar(nombre="plaza de San Roque", descripcion="Plaza donde discuten.")],
+    eventos=[Evento(
+        descripcion="Rosa discute con Julián.",
+        participantes=["Rosa Albornoz", "Julián Pinto"],
+        lugar="plaza de San Roque",
+    )],
+).model_dump_json()
 
-def extraer(cliente: LLMClient, capitulo: str, intentos: int = 3) -> ExtraccionCapitulo:
+def extraer(cliente: LLMClient, capitulo: str, intentos: int = 3,
+            con_ejemplo: bool = False) -> ExtraccionCapitulo:
     """Extrae la información de un texto que cabe en la ventana."""
     esquema = json.dumps(ExtraccionCapitulo.model_json_schema(), ensure_ascii=False)
-    base = [
-        Mensaje("system", SISTEMA.format(esquema=esquema)),
-        Mensaje("user", f"<capitulo>\n{capitulo}\n</capitulo>"),
-    ]
+    base = [Mensaje("system", SISTEMA.format(esquema=esquema))]
+    if con_ejemplo:
+        base += [
+            Mensaje("user", f"<capitulo>\n{EJEMPLO_TEXTO}\n</capitulo>"),
+            Mensaje("assistant", EJEMPLO_JSON),
+        ]
+    base.append(Mensaje("user", f"<capitulo>\n{capitulo}\n</capitulo>"))
     mensajes = base
     ultimo_error: Exception | None = None
     for _ in range(intentos):
