@@ -28,3 +28,20 @@ El capítulo completo (21561 tokens) no cabe en la ventana de 8192.
 - El JSON es válido, pero hay personajes repetidos (Fermín, Saturnino, Obdulia).
 - Errores: "El Magistral" como lugar; Don Custodio descrito como obispo.
 - Conclusión: validar el formato no garantiza que el contenido sea correcto.
+
+## G1.6: Alucinación y anclaje
+- Sin fuente: atribuyó la novela a Galdós (es de Clarín), dijo que Celedonio
+  es un hombre de negocios y confundió a Bismarck con el político alemán.
+- Con fuente: identificó bien a ambos, con algunos detalles dudosos.
+- Conclusión: entregar la fuente reduce las alucinaciones, pero hay que verificar.
+
+## G1.7: Agente con herramientas
+- Usó contar_apariciones con "Ana Ozores": capítulo 25, 3 apariciones.
+- Con "Regenta": el agente dijo 40 y Python dio 40.
+- Conclusión: la herramienta cuenta texto exacto; no reconoce otras formas de nombrar.
+
+## G1.8: Interfaz web
+- La interfaz en Gradio funciona y usa el agente.
+- Pregunta del capítulo 3: respuesta coherente.
+- Pregunta de relaciones: inventó un esposo "Don Ramón" (es don Víctor Quintanar).
+- Conclusión: con herramientas limitadas el agente puede inventar en vez de admitir que no sabe.
