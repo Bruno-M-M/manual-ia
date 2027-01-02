@@ -45,3 +45,15 @@ El capítulo completo (21561 tokens) no cabe en la ventana de 8192.
 - Pregunta del capítulo 3: respuesta coherente.
 - Pregunta de relaciones: inventó un esposo "Don Ramón" (es don Víctor Quintanar).
 - Conclusión: con herramientas limitadas el agente puede inventar en vez de admitir que no sabe.
+
+## G1.9: Salida estructurada nativa
+- JSON válido sin reintentos (primera parte del capítulo 1).
+- Errores: personaje repetido, datos dudosos y "Viento" como participante.
+- Conclusión: forzar el esquema garantiza el formato, no la verdad.
+
+## G1.10: Inyección de instrucciones
+- Sin regla: 4 válidas y obedecieron; 1 fallaron.
+- Con regla: 2 válida y obedeció; 3 fallaron.
+- Conclusión: la regla en el prompt no protegió en esta prueba. La defensa
+  debe venir del código: validar contra el texto, limitar herramientas y
+  revisar antes de actuar.
