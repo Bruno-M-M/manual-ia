@@ -22,3 +22,9 @@ El capítulo completo (21561 tokens) no cabe en la ventana de 8192.
 - Con 2000 palabras (3602 tokens) cabe. Pedí 10 palabras y devolvió solo 6.
 - Con 6 capítulos: error, pide 88369 tokens y la ventana es de 8192.
 - Diferencia con la guía: Ollama no recortó en silencio, dio error.
+
+## G1.5: Extracción del capítulo 1
+- Dividido en 10 partes de hasta 1500 palabras; 9 correctas, falló la 7.
+- El JSON es válido, pero hay personajes repetidos (Fermín, Saturnino, Obdulia).
+- Errores: "El Magistral" como lugar; Don Custodio descrito como obispo.
+- Conclusión: validar el formato no garantiza que el contenido sea correcto.

@@ -1,0 +1,771 @@
+{
+  "personajes": [
+    {
+      "nombre": "Bismarck",
+      "alias": [
+        "el de la tralla",
+        "el delantero",
+        "el pillo ilustre"
+      ],
+      "descripcion": "Piloto de la tralla que maneja el badajo de la Wamba y convoca al cabildo para los rezos y cánticos."
+    },
+    {
+      "nombre": "Celedonio",
+      "alias": [
+        "el acólito"
+      ],
+      "descripcion": "Acolito en funciones de campanero que se encuentra en una ventana y escupa a transeúntes, defendiendo las costumbres de la Iglesia primitiva."
+    },
+    {
+      "nombre": "don Fermín",
+      "alias": [],
+      "descripcion": "Un hombre que se menciona por su orgullo, comparado con don Rodrigo en la horca, y cuyo rostro se describe como bien conocido por su colorete."
+    },
+    {
+      "nombre": "don Pedro el campanero",
+      "alias": [],
+      "descripcion": "Un campanero que se reía al escuchar a don Fermín y menciona que se le conoce por su colorete."
+    },
+    {
+      "nombre": "el Magistral",
+      "alias": [
+        "el orador",
+        "el predicador"
+      ],
+      "descripcion": "Un hombre que entra en la escena y cuyo aspecto se describe como tener orgullo, y que se menciona por su fachenda."
+    },
+    {
+      "nombre": "el Papa",
+      "alias": [],
+      "descripcion": "Un personaje que Bismarck describe como el criao de todos los criaos, y que se ve pintado en un santo mu grande con un paraguas y mulas reemplazadas por carcas."
+    },
+    {
+      "nombre": "don Fermín de Pas",
+      "alias": [
+        "El Magistral",
+        "el Magistral",
+        "el Provisor",
+        "el canónigo"
+      ],
+      "descripcion": "El magistral de la catedral y provisor del obispo, que sube a la torre, muestra una apariencia de autoridad y elegancia, con una sotana de rico castor y un manteo de seda, y posee una mirada suave pero con expresiones de prudencia y calculadora."
+    },
+    {
+      "nombre": "La Regenta",
+      "alias": [],
+      "descripcion": "Una guapísima señora que pasea por su huerta, el Parque de los Ozores, y que es vista por Celedonio a través del anteojo del Provisor."
+    },
+    {
+      "nombre": "El Obispo",
+      "alias": [],
+      "descripcion": "El jefe religioso que es acompañado por Don Fermín de Pas en sus visitas a las aldeas, y que es considerado como prisionero voluntario por el Magistral."
+    },
+    {
+      "nombre": "El Provisor",
+      "alias": [],
+      "descripcion": "Un funcionario que tiene un anteojo que permite a Celedonio ver a la Regenta y al billar del casino, y que es visto como un huracán eclesiástico por Don Fermín de Pas."
+    },
+    {
+      "nombre": "Don Custodio",
+      "alias": [],
+      "descripcion": "Un obispo joven que es aborrecido por Don Fermín de Pas por ser Magistral desde los treinta años."
+    },
+    {
+      "nombre": "Don Saturnino Bermúdez",
+      "alias": [
+        "Saturnillo",
+        "don Saturno"
+      ],
+      "descripcion": "Un erudito que defiende con pasión la historia de los edificios antiguos de Vetusta, publicando artículos en El Lábaro que exageran la antigüedad de los caserones y usan retórica intensa para impresionar."
+    },
+    {
+      "nombre": "Páez",
+      "alias": [],
+      "descripcion": "Un habitante de la Colonia que, junto con otros, mantiene costumbres distinguidas y practica la religión como parte de su identidad social, siguiendo las tradiciones de familias nobles de la Encimada."
+    },
+    {
+      "nombre": "Don Frutos Redondo",
+      "alias": [],
+      "descripcion": "Un habitante de la Colonia que, junto con otros, mantiene costumbres distinguidas y practica la religión como parte de su identidad social, siguiendo las tradiciones de familias nobles de la Encimada."
+    },
+    {
+      "nombre": "Los Jacas",
+      "alias": [],
+      "descripcion": "Un grupo de habitantes de la Colonia que, junto con otros, mantiene costumbres distinguidas y practica la religión como parte de su identidad social, siguiendo las tradiciones de familias nobles de la Encimada."
+    },
+    {
+      "nombre": "Antolínez",
+      "alias": [],
+      "descripcion": "Un habitante de la Colonia que, junto con otros, mantiene costumbres distinguidas y practica la religión como parte de su identidad social, siguiendo las tradiciones de familias nobles de la Encimada."
+    },
+    {
+      "nombre": "Los Argumosa",
+      "alias": [],
+      "descripcion": "Un grupo de habitantes de la Colonia que, junto con otros, mantiene costumbres distinguidas y practica la religión como parte de su identidad social, siguiendo las tradiciones de familias nobles de la Encimada."
+    },
+    {
+      "nombre": "la joven",
+      "alias": [
+        "doncella de servicio",
+        "costurera"
+      ],
+      "descripcion": "Joven pálida con hábito del Carmen que se sienta arrodillada junto a un confesonario, observa la confesión de don Custodio con curiosidad maliciosa."
+    },
+    {
+      "nombre": "doña Obdulia Fandiño",
+      "alias": [],
+      "descripcion": "Viuda de Pomares, mujer despreocupada y original que tiene una relación íntima con don Saturnino, le escribe una carta para invitarlo a una cita, y se tocan en una tertulia."
+    },
+    {
+      "nombre": "Visitación Olías de Cuervo",
+      "alias": [],
+      "descripcion": "Una tertulia en la que se produce una interacción entre don Saturnino y doña Obdulia, donde se tocan con una rodilla en una pierna."
+    },
+    {
+      "nombre": "el señor de Palomares",
+      "alias": [],
+      "descripcion": "Un hombre que invita a don Saturnino a una visita a la catedral, acompañado de amigos, y que discute con él sobre un cuadro antiguo."
+    },
+    {
+      "nombre": "la esposa del señor de Palomares",
+      "alias": [],
+      "descripcion": "Participa en la conversación sobre el cuadro antiguo, y reacciona con crítica al comentario del señor de Palomares sobre el ahumado del cuadro."
+    },
+    {
+      "nombre": "Obdulia Fandiño",
+      "alias": [
+        "la viuda",
+        "Obdulita"
+      ],
+      "descripcion": "Hija de confesión del Magistral, que se viste de forma ostentosa y causa escándalo en la iglesia por su atuendo y sus conversaciones, que el Magistral considera inapropiadas."
+    },
+    {
+      "nombre": "Don Saturno",
+      "alias": [],
+      "descripcion": "Anticuario de Vetusta que admira la presencia de Obdulia y la considera una figura que le inspira admiración, aunque el Magistral la critica."
+    },
+    {
+      "nombre": "Infanzón",
+      "alias": [],
+      "descripcion": "Hombre de pueblo que admira los cuadros y que, al verlos, se siente atraído, especialmente por la copia de Murillo, y que es reprendido por su mujer por hablar de la pátina de los cuadros."
+    },
+    {
+      "nombre": "Bermúdez",
+      "alias": [],
+      "descripcion": "Arqueólogo que se muestra despectivo ante los cuadros nuevos y que, al ver a Obdulia, se siente afectado por su vestimenta, que lo distrae."
+    },
+    {
+      "nombre": "Don Saturnino",
+      "alias": [
+        "don Saturno"
+      ],
+      "descripcion": "Arqueólogo que recita capítulos de una Vetusta y explica sobre los reyes sepultados en la capilla del Panteón."
+    },
+    {
+      "nombre": "Obdulia",
+      "alias": [],
+      "descripcion": "Mujer que acompaña a Bermúdez, interrumpe al arqueólogo por temor a ratones y felicita a Bermúdez al final."
+    },
+    {
+      "nombre": "La Infanzón",
+      "alias": [],
+      "descripcion": "Joven que pregunta si las inscripciones están en latín y se muestra inquieto por la oscuridad."
+    }
+  ],
+  "lugares": [
+    {
+      "nombre": "Vetusta",
+      "descripcion": "Ciudad heroica que duerme la siesta, con calles llenas de polvo y basura, y una torre catedral que domina el paisaje."
+    },
+    {
+      "nombre": "la Santa Basílica",
+      "descripcion": "Iglesia con una torre de catedral que tiene una campana llamada Wamba y que suena en las grandes solemnidades."
+    },
+    {
+      "nombre": "la torre de la catedral",
+      "descripcion": "Torre de piedra del siglo dieciséis, con balaustrada elegante, una bola de bronce dorado y una cruz de hierro en su punta."
+    },
+    {
+      "nombre": "la plazuela",
+      "descripcion": "Lugar donde Celedonio escupa y dispara chinitas a transeúntes."
+    },
+    {
+      "nombre": "el valle",
+      "descripcion": "Área con castañedos, robledales y pomares que se destacan sobre prados y maizales, con vegetación verde y vigorosa."
+    },
+    {
+      "nombre": "la sierra",
+      "descripcion": "Montaña al noroeste de Vetusta, con vegetación menos vigorosa y un tinte rojizo, que se ve cubierta por una nube invisible."
+    },
+    {
+      "nombre": "el horizonte",
+      "descripcion": "Línea que marca el límite entre la tierra y el cielo, con montañas desvanecidas en la niebla y el mar al norte."
+    },
+    {
+      "nombre": "el caracol",
+      "descripcion": "Un lugar cercano a la ciudad donde se desarrollan los eventos, interceptado por el canónigo."
+    },
+    {
+      "nombre": "la calle de la Rúa",
+      "descripcion": "La calle donde se encuentra el canónigo y desde donde se observa su presencia en la torre."
+    },
+    {
+      "nombre": "El Magistral",
+      "descripcion": "El monte más alto de la provincia de Vetusta, que es considerado el límite de la ascensión de Don Fermín de Pas, y que está por delante del más robusto andarín."
+    },
+    {
+      "nombre": "La torre de la catedral de Vetusta",
+      "descripcion": "Lugar donde Don Fermín de Pas sube a la hora del coro, para contemplar la ciudad y ver a los ciudadanos como si fueran juguetes."
+    },
+    {
+      "nombre": "El Parque de los Ozores",
+      "descripcion": "Huerta donde la Regenta pasea leyendo un libro, visible desde la torre de la catedral por medio del anteojo del Provisor."
+    },
+    {
+      "nombre": "El billar del casino",
+      "descripcion": "Lugar junto a la iglesia de Santa María donde Celedonio ve pasar las bolas de marfil rodando por la mesa."
+    },
+    {
+      "nombre": "La Plaza Nueva",
+      "descripcion": "Plazuela donde se encuentra el palacio de la Regenta, que está bastante lejos de la torre de la catedral."
+    },
+    {
+      "nombre": "La Encimada",
+      "descripcion": "Barrio noble de Vetusta donde viven los linajudos y los más andrajosos, con conventos grandes, caserones y casas de tierra, y donde se encuentran iglesias y edificios históricos."
+    },
+    {
+      "nombre": "Catedral de Vetusta",
+      "descripcion": "Iglesia central de la ciudad que domina el barrio de la Encimada y desde la cual se ve la estructura urbana y social de Vetusta."
+    },
+    {
+      "nombre": "Campo del Sol",
+      "descripcion": "Zona al sudeste de Vetusta donde se ha desarrollado un pueblo de obreros alrededor de la Fábrica Vieja, y donde los pobres no pueden habitar por su pobreza."
+    },
+    {
+      "nombre": "Espolón",
+      "descripcion": "Lugar al oeste de Vetusta donde las Hermanitas de los Pobres han coronado su edificio con una tacita de plata, en un área cercana a palacios y chalets de la Colonia."
+    },
+    {
+      "nombre": "Salesas",
+      "descripcion": "Fábrica blanca en el norte de Vetusta, cerca de vertederos y cloacas, donde habitan herederas de familias nobles que han abandonado sus palacios por la estrechez del lugar."
+    },
+    {
+      "nombre": "El Campo del Sol",
+      "descripcion": "Un barrio de obreros donde se vive con trabajo y se predicar igualdad, donde el Magistral ve una pérdida de fe y una resistencia a su influencia religiosa."
+    },
+    {
+      "nombre": "La Colonia (Vetusta)",
+      "descripcion": "Un barrio del noroeste que se ve como una ciudad de riqueza y color, donde los habitantes mantienen costumbres nobles y creen en la religión, y donde el Magistral ve una oportunidad para expandir su influencia."
+    },
+    {
+      "nombre": "Santa María",
+      "descripcion": "Una iglesia antigua de la Encimada que, aunque ya ruina, fue parte de la historia de la catedral y que se considera un monumento nacional por don Saturnino Bermúdez."
+    },
+    {
+      "nombre": "San Pedro",
+      "descripcion": "Otra iglesia antigua de la Encimada que, junto con Santa María, fue parte de la historia de la catedral y que se considera un monumento nacional por don Saturnino Bermúdez."
+    },
+    {
+      "nombre": "la gran nave central del trascoro",
+      "descripcion": "Lugar donde hay pocos fieles, esparcidos en capillas laterales."
+    },
+    {
+      "nombre": "capillas laterales",
+      "descripcion": "Capillas abiertas en los muros, donde se ven mujeres arrodilladas o sentadas en los pies, rodeando confesonarios."
+    },
+    {
+      "nombre": "segunda capilla del Norte",
+      "descripcion": "Capilla más oscura donde don Fermín distingue a dos señoras hablando en voz baja."
+    },
+    {
+      "nombre": "capilla del Magistral",
+      "descripcion": "Capilla con dos candeleros de bronce sin velas, un Jesús Nazareno de talla con ojos de cristal tristes, y un ambiente de tinieblas."
+    },
+    {
+      "nombre": "valla del coro a la capilla mayor",
+      "descripcion": "Estructura cerrada que impide el acceso al coro desde la nave del trasaltar."
+    },
+    {
+      "nombre": "nave del trasaltar flanqueada por capillas",
+      "descripcion": "Ruta que sigue don Fermín hacia la sacristía, con haces de columnas y confesonarios ocultos en el ábside."
+    },
+    {
+      "nombre": "calle del Rosario",
+      "descripcion": "Lugar por el cual don Saturnino sale de noche disfrazado, en busca de luchar con la tentación."
+    },
+    {
+      "nombre": "calle de Quintana",
+      "descripcion": "Calle que sigue don Saturnino después de salir por la calle del Rosario, en su camino hacia la plaza del Pan."
+    },
+    {
+      "nombre": "plaza del Pan",
+      "descripcion": "Lugar donde don Saturnino llega por la noche y deja a la Encimada en la Colonia."
+    },
+    {
+      "nombre": "Colonia",
+      "descripcion": "Zona donde la Encimada se aventura solitaria por las noches, en la que don Saturnino llega para enfrentar la tentación."
+    },
+    {
+      "nombre": "un callejón inmundo",
+      "descripcion": "Lugar donde don Saturnino llega al borde de la tentación, y donde se encuentra una puerta desvencijada, sucia y negra en las sombras."
+    },
+    {
+      "nombre": "catedral",
+      "descripcion": "Lugar a donde se invita a don Saturnino por doña Obdulia, para visitar con amigos de Palomares."
+    },
+    {
+      "nombre": "despacho de don Saturnino",
+      "descripcion": "Espacio en su casa donde después de cenar, escribe versos o maneja libros, y se acuesta satisfecho."
+    },
+    {
+      "nombre": "La sacristía",
+      "descripcion": "Espacio en la catedral donde se almacenan cuadros y donde se produce el escándalo por la presencia de Obdulia y su vestimenta."
+    },
+    {
+      "nombre": "La catedral",
+      "descripcion": "Lugar sagrado donde se produce la escena principal, donde Obdulia y otros personajes se encuentran y donde se discuten los cuadros y la vestimenta."
+    },
+    {
+      "nombre": "El Panteón de los Reyes",
+      "descripcion": "Lugar donde el arqueólogo Bermúdez desea visitar, que se encuentra en la catedral y donde el ambiente se ve afectado por la presencia de Obdulia."
+    },
+    {
+      "nombre": "Capilla del Panteón",
+      "descripcion": "Espacio ancho, oscuro y frío, con fábrica tosca, donde se encuentran los reyes sepultados y se realiza la conversación entre los personajes."
+    },
+    {
+      "nombre": "Cripta del muro",
+      "descripcion": "Espacio cavado en uno de los muros de la capilla, con un sepulcro de piedra cubierto de relieves e inscripciones ilegibles."
+    },
+    {
+      "nombre": "Pasadizo entre sepulcro y muro",
+      "descripcion": "Estrecho pasadizo de un pie de ancho, situado entre el sepulcro y el muro, donde Bermúdez y Obdulia se pierden de vista en la oscuridad."
+    },
+    {
+      "nombre": "Verja de hierro",
+      "descripcion": "Elemento metálico que separa el pasadizo del resto del espacio, con la parte interior completamente oscura."
+    }
+  ],
+  "eventos": [
+    {
+      "descripcion": "Bismarck convoca al cabildo para los rezos y cánticos de la iglesia.",
+      "participantes": [
+        "Bismarck",
+        "Celedonio"
+      ],
+      "lugar": "la Santa Basílica"
+    },
+    {
+      "descripcion": "Bismarck y Celedonio discuten sobre el orgullo y la humildad en la iglesia.",
+      "participantes": [
+        "Bismarck",
+        "Celedonio"
+      ],
+      "lugar": "la plazuela"
+    },
+    {
+      "descripcion": "Se toca la campana de la Wamba en el momento del Laudes.",
+      "participantes": [
+        "Bismarck",
+        "Celedonio"
+      ],
+      "lugar": "la torre de la catedral"
+    },
+    {
+      "descripcion": "Los prados y vegetación del valle renacen tras las lluvias de septiembre.",
+      "participantes": [],
+      "lugar": "el valle"
+    },
+    {
+      "descripcion": "La sierra muestra un tinte rojizo y está cubierta por una nube invisible.",
+      "participantes": [],
+      "lugar": "la sierra"
+    },
+    {
+      "descripcion": "El cielo despejado muestra nubecillas doradas y una luna apagada flotando entre ellas.",
+      "participantes": [],
+      "lugar": "el horizonte"
+    },
+    {
+      "descripcion": "Un hombre sube por el caracol y es reconocido como don Fermín de Pas, el magistral.",
+      "participantes": [
+        "Celedonio",
+        "Bismarck"
+      ],
+      "lugar": "el caracol"
+    },
+    {
+      "descripcion": "Celedonio observa al canónigo desde la ventana y siente miedo por su presencia.",
+      "participantes": [
+        "Celedonio",
+        "Bismarck"
+      ],
+      "lugar": "el caracol"
+    },
+    {
+      "descripcion": "Bismarck se oculta detrás de la Wamba para evitar la presencia del canónigo.",
+      "participantes": [
+        "Bismarck"
+      ],
+      "lugar": null
+    },
+    {
+      "descripcion": "El canónigo saca un tubo de oro de su sotana y lo usa como fusil para apuntar hacia la calle.",
+      "participantes": [
+        "don Fermín de Pas"
+      ],
+      "lugar": "la torre de la catedral"
+    },
+    {
+      "descripcion": "El acólito se acerca por detrás del canónigo para seguir la dirección del anteojo.",
+      "participantes": [
+        "Celedonio"
+      ],
+      "lugar": "la torre de la catedral"
+    },
+    {
+      "descripcion": "Don Fermín de Pas sube a la montaña más alta de la provincia de Vetusta, dejando atrás al más robusto andarín.",
+      "participantes": [
+        "Don Fermín de Pas"
+      ],
+      "lugar": "El Magistral"
+    },
+    {
+      "descripcion": "Don Fermín de Pas sube a la torre de la catedral de Vetusta durante la hora del coro, para contemplar la ciudad.",
+      "participantes": [
+        "Don Fermín de Pas"
+      ],
+      "lugar": "La torre de la catedral de Vetusta"
+    },
+    {
+      "descripcion": "Celedonio mira por el anteojo del Provisor y ve a la Regenta paseando por el Parque de los Ozores.",
+      "participantes": [
+        "Celedonio",
+        "La Regenta"
+      ],
+      "lugar": "El Parque de los Ozores"
+    },
+    {
+      "descripcion": "Celedonio ve pasar las bolas de marfil rodando por la mesa del billar del casino.",
+      "participantes": [
+        "Celedonio"
+      ],
+      "lugar": "El billar del casino"
+    },
+    {
+      "descripcion": "El Magistral pasea lentamente por la ciudad, escudriñando sus rincones y aplicando su espíritu a una inspección minuciosa.",
+      "participantes": [
+        "Don Fermín de Pas"
+      ],
+      "lugar": null
+    },
+    {
+      "descripcion": "Don Fermín de Pas reflexiona sobre sus sueños de juventud de oficiar en Toledo y asistir en Roma a un cónclave de cardenales.",
+      "participantes": [
+        "Don Fermín de Pas"
+      ],
+      "lugar": null
+    },
+    {
+      "descripcion": "El Magistral recuerda su infancia como pastor en los puertos de Tarsa y cómo imaginaba una ciudad enorme llamada Vetusta.",
+      "participantes": [
+        "El Magistral"
+      ],
+      "lugar": "Tarsa"
+    },
+    {
+      "descripcion": "El Magistral, mientras predica, siente un placer intenso que le impide continuar con su elocuencia, percibiendo el ambiente de la capilla y el silencio de los fieles.",
+      "participantes": [
+        "El Magistral",
+        "los fieles"
+      ],
+      "lugar": "catedral de Vetusta"
+    },
+    {
+      "descripcion": "El Magistral observa desde la torre de la catedral el barrio noble de la Encimada y los restos de la antigua muralla en casas viejas y ruinosas.",
+      "participantes": [
+        "El Magistral"
+      ],
+      "lugar": "la Encimada"
+    },
+    {
+      "descripcion": "El Magistral ve que los conventos ocupan casi la mitad del terreno de la Encimada, incluyendo Santo Domingo, las Recoletas y San Vicente, que ahora es un cuartel.",
+      "participantes": [
+        "El Magistral"
+      ],
+      "lugar": "la Encimada"
+    },
+    {
+      "descripcion": "Las Hermanitas de los Pobres han coronado su edificio con una tacita de plata cerca del Espolón, en un área de la Colonia.",
+      "participantes": [
+        "Las Hermanitas de los Pobres"
+      ],
+      "lugar": "Espolón"
+    },
+    {
+      "descripcion": "Las herederas de familias nobles habitan en una casa vieja cerca de las Salesas, tras haber abandonado sus palacios por la estrechez del lugar.",
+      "participantes": [
+        "las herederas de familias nobles"
+      ],
+      "lugar": "cerca de las Salesas"
+    },
+    {
+      "descripcion": "Los habitantes del Campo del Sol rechazan la fe católica y escuchan a pastores protestantes que predicarán igualdad y reparto, mientras que el Magistral no logra influir en ellos.",
+      "participantes": [
+        "El Magistral",
+        "Los trabajadores del Campo del Sol",
+        "Un pastor protestante"
+      ],
+      "lugar": "El Campo del Sol"
+    },
+    {
+      "descripcion": "Un grupo de ciudadanas del barrio de obreros intenta matar a un pastor protestante con piedras, lo que genera una reacción de desilusión en el Magistral.",
+      "participantes": [
+        "Las mujeres del barrio de obreros",
+        "Un pastor protestante",
+        "El Magistral"
+      ],
+      "lugar": null
+    },
+    {
+      "descripcion": "Don Saturnino Bermúdez publica artículos en El Lábaro defendiendo la antigüedad de los caserones de Vetusta, exagerando su historia y usando retórica intensa.",
+      "participantes": [
+        "Don Saturnino Bermúdez",
+        "El Ayuntamiento radical"
+      ],
+      "lugar": "El Lábaro"
+    },
+    {
+      "descripcion": "El Magistral observa desde su observatorio la Encimada, la Colonia y el Campo del Sol, y se siente atraído por la fe de los habitantes de la Encimada.",
+      "participantes": [
+        "El Magistral"
+      ],
+      "lugar": "El observatorio"
+    },
+    {
+      "descripcion": "El Magistral entra en la nave Norte de la iglesia de la Encimada y se siente envuelto por la luz y el manteo que le da una apariencia mística y romántica.",
+      "participantes": [
+        "El Magistral"
+      ],
+      "lugar": "La nave Norte de la iglesia"
+    },
+    {
+      "descripcion": "Don Saturnino Bermúdez afirma tener documentos que prueban que el apellido Bermúdez proviene del rey Bermudo, y defiende la historia de los caserones como glorias nacionales.",
+      "participantes": [
+        "Don Saturnino Bermúdez"
+      ],
+      "lugar": null
+    },
+    {
+      "descripcion": "Don Fermín observa a dos señoras hablando en voz baja en la segunda capilla del Norte.",
+      "participantes": [
+        "don Fermín",
+        "dos señoras"
+      ],
+      "lugar": "segunda capilla del Norte"
+    },
+    {
+      "descripcion": "Las dos señoras quieren ir tras don Fermín pero no se atreven, lo esperan y lo buscan.",
+      "participantes": [
+        "dos señoras"
+      ],
+      "lugar": null
+    },
+    {
+      "descripcion": "Don Fermín llega a la capilla del Magistral y observa el Jesús Nazareno con ojos de cristal tristes.",
+      "participantes": [
+        "don Fermín"
+      ],
+      "lugar": "capilla del Magistral"
+    },
+    {
+      "descripcion": "Don Fermín pasa junto a la puerta de escape del coro y llega al crucero.",
+      "participantes": [
+        "don Fermín"
+      ],
+      "lugar": "crucero"
+    },
+    {
+      "descripcion": "Don Custodio sale de un confesonario al pasar el Magistral, pálido y sudoroso.",
+      "participantes": [
+        "don Fermín",
+        "don Custodio"
+      ],
+      "lugar": "nave del trasaltar flanqueada por capillas"
+    },
+    {
+      "descripcion": "La joven doncella con hábito del Carmen se sienta arrodillada junto a un confesonario, observando la confesión de don Custodio.",
+      "participantes": [
+        "don Fermín",
+        "la joven"
+      ],
+      "lugar": "confesonario en el ábside"
+    },
+    {
+      "descripcion": "Don Saturnino sale de noche disfrazado de capa y sombrero flexible para enfrentar la tentación en las calles de Vetusta.",
+      "participantes": [
+        "don Saturnino Bermúdez"
+      ],
+      "lugar": "calle del Rosario, calle de Quintana, plaza del Pan, Colonia"
+    },
+    {
+      "descripcion": "Don Saturnino llega a un callejón inmundo y se encuentra con la tentación, que lo hace retroceder y volver a las calles anchas.",
+      "participantes": [
+        "don Saturnino Bermúdez"
+      ],
+      "lugar": "un callejón inmundo"
+    },
+    {
+      "descripcion": "Don Saturnino, en su casa, después de cenar, escribe versos o maneja libros en su despacho.",
+      "participantes": [
+        "don Saturnino Bermúdez"
+      ],
+      "lugar": "despacho de don Saturnino"
+    },
+    {
+      "descripcion": "Don Saturnino recibe una carta de doña Obdulia Fandiño, que le invita a una cita en su casa.",
+      "participantes": [
+        "don Saturnino Bermúdez",
+        "doña Obdulia Fandiño"
+      ],
+      "lugar": "casa de doña Obdulia"
+    },
+    {
+      "descripcion": "Don Saturnino va a casa de doña Obdulia para ver un cuadro antiguo que representa a San Pablo primer ermitaño.",
+      "participantes": [
+        "don Saturnino Bermúdez",
+        "el señor de Palomares",
+        "la esposa del señor de Palomares"
+      ],
+      "lugar": "casa de doña Obdulia"
+    },
+    {
+      "descripcion": "El señor de Palomares y su esposa discuten sobre el estado del cuadro antiguo, y don Saturnino defiende que el ahumado es pátina, no humo.",
+      "participantes": [
+        "don Saturnino Bermúdez",
+        "el señor de Palomares",
+        "la esposa del señor de Palomares"
+      ],
+      "lugar": "casa de doña Obdulia"
+    },
+    {
+      "descripcion": "En una tertulia, doña Obdulia toca con una rodilla a una pierna de don Saturnino, y ambos no se retiran.",
+      "participantes": [
+        "don Saturnino Bermúdez",
+        "doña Obdulia Fandiño"
+      ],
+      "lugar": "tertulia de Visitación Olías de Cuervo"
+    },
+    {
+      "descripcion": "El Magistral se acerca a saludar a don Saturno y a Obdulia, y se inclina ante los habitantes de Palomares.",
+      "participantes": [
+        "el Magistral",
+        "don Saturno",
+        "Obdulia",
+        "los habitantes de Palomares"
+      ],
+      "lugar": "la catedral"
+    },
+    {
+      "descripcion": "Obdulia se viste de forma ostentosa y causa escándalo por su coraza de seda escarlata y su vestimenta.",
+      "participantes": [
+        "Obdulia",
+        "el Magistral",
+        "don Saturno"
+      ],
+      "lugar": "la sacristía"
+    },
+    {
+      "descripcion": "El Magistral se despiden y se retira, vestido con el roquete, la muceta y la capa de coro.",
+      "participantes": [
+        "el Magistral"
+      ],
+      "lugar": "la catedral"
+    },
+    {
+      "descripcion": "Obdulia se fija en una copia de Murillo San Juan de Dios y exclama su admiración.",
+      "participantes": [
+        "Obdulia",
+        "don Saturno"
+      ],
+      "lugar": "la sacristía"
+    },
+    {
+      "descripcion": "Infanzón reprende a su mujer por hablar de la pátina de un cuadro, diciéndole que no tiene pátina.",
+      "participantes": [
+        "Infanzón",
+        "su mujer"
+      ],
+      "lugar": "la sacristía"
+    },
+    {
+      "descripcion": "Bermúdez indica el camino hacia el Panteón de los Reyes y es interrumpido por las beatas que se molestan con la coraza de Obdulia.",
+      "participantes": [
+        "Bermúdez",
+        "las beatas"
+      ],
+      "lugar": "la catedral"
+    },
+    {
+      "descripcion": "El arqueólogo Bermúdez se siente impactado por la atrevida vestimenta de Obdulia, que le provoca confusión en su estudio de los reyes.",
+      "participantes": [
+        "Bermúdez"
+      ],
+      "lugar": "el Panteón de los Reyes"
+    },
+    {
+      "descripcion": "El Magistral se siente molesto por la presencia de Obdulia y por el contraste entre su vestimenta y el ambiente sagrado de la iglesia.",
+      "participantes": [
+        "el Magistral"
+      ],
+      "lugar": null
+    },
+    {
+      "descripcion": "Entrada de los personajes en la capilla del Panteón.",
+      "participantes": [
+        "Don Saturnino",
+        "Obdulia",
+        "Bermúdez"
+      ],
+      "lugar": "Capilla del Panteón"
+    },
+    {
+      "descripcion": "Don Saturnino recita los capítulos 1.º a 4.º de una Vetusta y comienza a finalizar el epílogo.",
+      "participantes": [
+        "Don Saturnino"
+      ],
+      "lugar": "Capilla del Panteón"
+    },
+    {
+      "descripcion": "Obdulia interrumpe al arqueólogo por sentir ratones en el pasadizo.",
+      "participantes": [
+        "Obdulia",
+        "Don Saturnino"
+      ],
+      "lugar": "Pasadizo entre sepulcro y muro"
+    },
+    {
+      "descripcion": "Don Saturnino tranquiliza a Obdulia y concluye su discurso sobre los reyes sepultados.",
+      "participantes": [
+        "Don Saturnino",
+        "Obdulia"
+      ],
+      "lugar": "Capilla del Panteón"
+    },
+    {
+      "descripcion": "Obdulia felicita a Bermúdez con un apretón de manos en la sombra.",
+      "participantes": [
+        "Obdulia",
+        "Bermúdez"
+      ],
+      "lugar": "Pasadizo entre sepulcro y muro"
+    },
+    {
+      "descripcion": "Los lugareños se quedan en el lado de la verja del pasadizo mientras el resto se pierde en la oscuridad.",
+      "participantes": [
+        "Bermúdez",
+        "Obdulia"
+      ],
+      "lugar": "Pasadizo entre sepulcro y muro"
+    }
+  ]
+}
